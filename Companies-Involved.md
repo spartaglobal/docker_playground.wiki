@@ -1,0 +1,1 @@
+![](https://www.gradjobs.co.uk/documents/company-logo/647-sparta-new-branding-1351.jpg)
